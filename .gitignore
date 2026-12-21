@@ -1,0 +1,33 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Build output
+bin/
+obj/
+
+# Compiled binaries
+*.dll
+*.exe
+*.pdb
+
+# NuGet packages
+packages/
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+appsettings.Development.json
+
+# OS files
+.DS_Store
+Thumbs.db
